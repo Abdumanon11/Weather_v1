@@ -1,0 +1,168 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+    body{
+    min-height:100vh;
+
+    background:linear-gradient(
+        135deg,
+        #4facfe,
+        #00c6fb
+    );
+
+    font-family:Arial,sans-serif ;
+    justify-content: center;
+    align-items: center;
+}
+
+main{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:90vh;
+}
+
+
+.weather-container{
+    width:420px;
+}
+
+
+header{
+    padding:30px 0;
+}
+
+header h1{
+    color:white;
+    text-align:center;
+    font-size:38px;
+}
+.search-box{
+    display:flex;
+    gap: 10px;
+    margin-bottom: 20px;
+
+}
+
+.search-box input{
+    flex: 1;
+    padding: 14px;
+    border:none;
+    border-radius:12px;
+    outline: none;
+    font-size: 16px; 
+}
+.search-box button{
+    width: 55px;
+    border: none;
+    border-radius: 12px;
+    background: white;
+    cursor: pointer;
+    font-size: 20px;
+    transition: .3s;
+     
+}
+
+.search-box button:hover{
+    transform:scale(1.05);
+    background:#f3f4f6;
+}
+
+.weather-card{
+    margin-top:20px;
+    background: rgba(255,255,255,.18);
+    backdrop-filter: blur(18px);
+    border: 1px solid  rgba(255,255,255,.3);
+    border-radius: 25px;
+    padding: 30px;
+    text-align: center;
+    color:white;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+     transition:
+        transform .35s,
+        box-shadow .35s;
+
+}
+
+
+.weather-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+}
+
+.weather-icon img{
+    width: 120px;
+    height: 120px;
+    margin-bottom: 15px;
+}
+
+.city-name{
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+.temperature{
+    font-size: 80px;
+    font-weight: bold;
+     margin:10px 0;
+}
+ .description{
+    margin-top:10px;
+    font-size: 22px;
+    opacity: .9;
+
+ }
+
+ .weather-info{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-top:30px;
+}
+
+ .info-item{
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items:center;
+    gap: 8px;
+ }
+
+ .info-item img{
+    width: 35px;
+    height: 35px;
+ }
+ .info-item span{
+    font-size: 18px;
+ }
+
+ .loader{
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    margin-bottom: 20px;
+    animation: pulse 1s infinite;
+ }
+ .hidden{
+    display: none;
+ }
+
+ @keyframes pluce {
+    0%{
+        opacity: .3;
+    }
+    50%{
+        opacity: 1;
+    }
+    100%{
+        opacity: .3;
+    }
+ }
+
+
+
+
