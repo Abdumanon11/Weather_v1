@@ -12,7 +12,7 @@ const feels = document.querySelectorAll(".info-item span")[2];
 const weatherIcon = document.querySelector(".weather-icon img")
 const loader = document.querySelector(".loader");
 
-const API_KEY = "8b96466c351dc481a9126d32435faa0d"
+const API_KEY = "a36d7fe46fb01a9ee8f24365f1baec90"
 
 async function getWeather(city) {
     const url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${API_KEY}&units=metric&lang=ru`
