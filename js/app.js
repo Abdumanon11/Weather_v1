@@ -34,7 +34,7 @@ const data = await response.json();
 loader.classList.add("hidden")
     searchBtn.disabled = false;
     if(data.cod !== 200){
-        const data = await response.json();
+    
         
         cityName.textContent = "Город не найден";
         temperature.textContent = "--°C";
